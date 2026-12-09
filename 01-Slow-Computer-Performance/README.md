@@ -41,5 +41,7 @@ Learned how startup applications, resource utilization, and disk space impact Wi
 
 
 ![Task Manager Performance](Screenshots/Task-manager-performance.png)
+![Temporary_Files](Screenshots/Temporary-Files.png)
+
 
 
