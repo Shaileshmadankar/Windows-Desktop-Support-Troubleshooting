@@ -39,3 +39,5 @@ User reports that the Windows computer is running slowly and applications take a
 # Learning Outcome
 Learned how startup applications, resource utilization, and disk space impact Windows performance.
 
+
+![Task Manager Performance](Screenshots/Task-manager-performance.png)
