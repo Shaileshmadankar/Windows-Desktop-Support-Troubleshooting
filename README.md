@@ -1,6 +1,6 @@
 # Windows-Desktop-Support-Troubleshooting
 
-## This repository contains practical Windows desktop support and troubleshooting scenarios commonly handled by Desktop Support Engineers, IT Support Engineers, Helpdesk Technicians, and Service Desk Analysts.
+### This repository contains practical Windows desktop support and troubleshooting scenarios commonly handled by Desktop Support Engineers, IT Support Engineers, Helpdesk Technicians, and Service Desk Analysts.
 
 ## Topics Covered
 
